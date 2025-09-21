@@ -1,0 +1,9 @@
+Social Media Post: Futuristic Branding Promo
+
+Post Description:
+A sleek, neon-blue and black futuristic social media template promoting 
+Aether Agency’s AI-powered branding services. The post features abstract 
+geometric shapes, the agency tagline "Shaping the Future of Branding with AI," 
+and a call-to-action: "Build Your Future Brand with Us."
+
+File: post.png (attached in this repo under /phase2-design/)
